@@ -1,34 +1,10 @@
 <p align="center">
-  <img src="assets/garden-header.svg" width="100%" alt="aquatichan: a night garden of swaying flowers" />
+  <img src="garden-header.svg" width="100%" alt="aquatichan: a night garden of swaying flowers" />
 </p>
 
-<table>
-  <tr>
-    <td valign="top" width="33%">
-      <img src="ascii-animation.gif" width="100%" alt="welcome to aquatichan's page" />
-    </td>
-    <td valign="top">
-      <h2 align="center">aquatichan:~$ whoami</h2>
-      <p align="center">
-        16, htx · math competitions, web apps, ai startups, and too many browser tabs
-        <br /><br />
-        🦄 lets make a unicorn together: aaronhanqin[at]gmail[dot]com 🚀
-        <br /><br />
-        <i>math and research by day, sloppy-yet-functional repos by night</i>
-      </p>
-      <h2 align="center">technical skills</h2>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=py,java,html,css,js,react,ts,latex" />
-        <br />
-        <img src="https://skillicons.dev/icons?i=git,sqlite,mysql,lua,swift,vite,npm,cloudflare" />
-      </p>
-    </td>
-  </tr>
-</table>
+<img src="vine-divider.svg" width="100%" alt="" />
 
-<img src="assets/vine-divider.svg" width="100%" alt="" />
-
-<h2 align="center">🌼 receipts</h2>
+<h1 align="center">🌼 receipts</h2>
 
 <div align="center">
 
@@ -40,9 +16,20 @@
 | Best Use of Science (Houston local award) | NASA Space Apps Challenge 2026 | terragauge |
 | 4th in TX-07 | Congressional App Challenge 2025 | ecoisland |
 
+<img src="vine-divider.svg" width="100%" alt="" />
+
 </div>
 
-<img src="assets/vine-divider.svg" width="100%" alt="" />
+<div>
+
+<h1 align="center">🛠️ technical skills</h2>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,html,css,js,react,ts,latex,git,sqlite,mysql,lua,swift,vercel,cloudflare" />
+</p>
+
+</div>
+
+<img src="vine-divider.svg" width="100%" alt="" />
 
 <h1 align="center">🌷 built with the team</h1>
 <p align="center"><sub>hackathon and startup projects i build with friends in houston. the diagrams are how the code actually flows.</sub></p>
@@ -172,10 +159,8 @@ flowchart LR
 - 2nd of 285 projects at dsh hacks v2 (ai x healthcare)
 - a screening aid, not a diagnosis
 
-<img src="assets/vine-divider.svg" width="100%" alt="" />
-
 <p align="center">
-  <img src="assets/garden-footer.svg" width="100%" alt="a bed of blooming flowers" />
+  <img src="garden-footer.svg" width="100%" alt="a bed of blooming flowers" />
   <br />
-  <sub>thanks for stopping by · aaronhanqin[at]gmail[dot]com</sub>
+  <sub>🚀 thanks for stopping by · lets build a unicorn: aaronhanqin@gmail.com 🦄</sub>
 </p>
